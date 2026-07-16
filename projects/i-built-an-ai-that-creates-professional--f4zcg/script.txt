@@ -1,0 +1,18 @@
+# SARION Studio YouTube Short Script (30 Seconds)
+
+**Title:** I Made an AI That Edits Videos for Me
+
+**[0–3s | Hook]**
+"Imagine creating a professional YouTube video... without opening a video editor."
+
+**[3–8s | Problem]**
+"Most creators spend hours writing scripts, finding footage, adding animations, syncing voiceovers, and editing."
+
+**[8–18s | Solution]**
+"I built **SARION Studio**. Just enter a topic, and it automatically generates the script, plans every scene, matches the right visuals, adds cinematic animations, creates subtitles, and renders a complete video."
+
+**[18–25s | Result]**
+"Instead of editing for six hours, I can generate a production-ready video in minutes."
+
+**[25–30s | CTA]**
+"This is just the beginning. Follow **SARION** to watch me build the future of AI video creation."

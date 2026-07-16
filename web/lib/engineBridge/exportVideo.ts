@@ -8,8 +8,9 @@ import { buildProjectConfig, readDirection, readProjectConfig } from "./buildCon
 import { updateStage } from "./jobs";
 import { logEvent } from "./telemetry";
 import { markLatestPatchRendered } from "./patchHistory";
-import { generateAssetResolverReport, formatAssetResolverReport } from "./assetResolverReport";
+import { generateAssetResolverReport, formatAssetResolverReport, generateGeneratedShotGaps, computeGeneratedAssetSummary } from "./assetResolverReport";
 import { getChecklistWithStatus } from "./assetChecklist";
+import { readVisualMemory, writeVisualMemory } from "./visualMemory";
 import type { Job, RenderRecord } from "./types";
 
 let bundlePromise: Promise<string> | null = null;
@@ -110,6 +111,18 @@ export async function runExportPipeline(job: Job, options: ExportOptions = {}): 
       );
     }
 
+    // Phase 5.1: a beat whose blueprint shots are all unresolved (no upload, no usable generated
+    // asset at any tier) would otherwise silently render with an empty background — block it the
+    // same way a missing required checklist item already does.
+    const generatedShotGaps = generateGeneratedShotGaps(projectId, config);
+    if (generatedShotGaps.length > 0) {
+      throw new Error(
+        `${generatedShotGaps.length} beat(s) have planned shots with no resolvable background asset. ${generatedShotGaps
+          .map((g) => `${g.beatId}: ${g.reason}`)
+          .join(" ")} Upload a background asset, approve a generated shot, or wait for generation to complete.`
+      );
+    }
+
     updateStage(job.id, "verify", { status: "completed", message: `${assetReport.rows.length} asset(s) verified` });
 
     updateStage(job.id, "bundle", { status: "running" });
@@ -165,6 +178,36 @@ export async function runExportPipeline(job: Job, options: ExportOptions = {}): 
     };
 
     fs.writeFileSync(path.join(projectRendersDir(projectId), `render-${timestamp}.json`), JSON.stringify(record, null, 2));
+
+    // Phase 5.1: every generated shot that actually made it into this successful render becomes
+    // more "reusable" — real reuse tracking, not a fabricated number, incremented only for shots
+    // whose layer genuinely appears in the rendered config.
+    const generatedShotIds = config.scenes.flatMap((scene) => scene.layers.filter((l) => l.id.startsWith("generated-")).map((l) => l.id.replace(/^generated-/, "")));
+    if (generatedShotIds.length > 0) {
+      let memory = readVisualMemory(projectId);
+      const usedAt = new Date(timestamp).toISOString();
+      memory = {
+        ...memory,
+        generatedShots: memory.generatedShots.map((r) => (generatedShotIds.includes(r.shotId) ? { ...r, reuseCount: r.reuseCount + 1, lastUsedAt: usedAt } : r)),
+      };
+      writeVisualMemory(projectId, memory);
+    }
+
+    const generatedAssetSummary = computeGeneratedAssetSummary(projectId, config);
+    const productionReport = {
+      generatedAt: new Date(timestamp).toISOString(),
+      uploadedAssetsUsed: generatedAssetSummary.beatsUsingUploadedBackground,
+      generatedAssetsUsed: generatedAssetSummary.generatedApprovedCount + generatedAssetSummary.generatedReusedCount,
+      generatedApproved: generatedAssetSummary.generatedApprovedCount,
+      generatedReused: generatedAssetSummary.generatedReusedCount,
+      visualMemoryHits: generatedAssetSummary.visualMemoryHitCount,
+      providersUsed: generatedAssetSummary.providersUsed,
+      totalBeatsWithBlueprintShots: generatedAssetSummary.beatsWithBlueprintShots,
+      unusedOrMissing: generatedAssetSummary.missingCount,
+      compositionTimeMs: renderStart - pipelineStart,
+      generationRenderTimeMs: exportTimeMs,
+    };
+    fs.writeFileSync(path.join(projectRendersDir(projectId), `render-${timestamp}-production-report.json`), JSON.stringify(productionReport, null, 2));
 
     logEvent(projectId, { type: "render", jobType: "export", status: "completed", durationMs: Date.now() - pipelineStart, sceneCount: config.scenes.length });
     markLatestPatchRendered(projectId);

@@ -10,6 +10,11 @@ import { createDefaultAssetEngine } from "@engine/asset-engine/AssetEngine";
 import { composeProject } from "@engine/composition-engine/RenderPlanner";
 import { readAssetOverrides, validateAssetOverrides } from "./assetOverrides";
 import { readAssetChecklist, readChecklistStatus } from "./assetChecklist";
+import { readProductionBlueprint } from "./production";
+import { readGenerationQueue, readUnifiedAssets } from "./generation";
+import { readVisualMemory } from "./visualMemory";
+import { prioritizeBeatBackground } from "@engine/asset-resolver/AssetPrioritizer";
+import { bindGeneratedShotsToScene } from "@engine/asset-resolver/SceneAssetBinder";
 import type { ProjectConfig } from "@engine/types";
 import type { StoryDocument } from "@engine/story-engine/types";
 import type { DirectionDocument } from "@engine/director/types";
@@ -47,6 +52,31 @@ export function buildProjectConfig(projectId: string): ProjectConfig {
   const direction = readDirection(answers.projectId) as DirectionDocument | null;
   const composed = composeProject(scenes, story, answers.fps, checklist, checklistStatus, direction);
   scenes = composed.scenes;
+
+  // Phase 5.1: fold approved/reused generated video shots into each beat's background zone —
+  // a real, additive no-op for any project without a production blueprint (every Phase 1/2-only
+  // project renders exactly as before). An uploaded checklist background always wins outright
+  // (already composited above by `composeProject`), so this only ever fills a gap, never
+  // competes with or duplicates it.
+  const blueprint = readProductionBlueprint(answers.projectId);
+  if (blueprint) {
+    const queue = readGenerationQueue(answers.projectId);
+    const unifiedAssets = readUnifiedAssets(answers.projectId);
+    const visualMemory = readVisualMemory(answers.projectId);
+
+    scenes = scenes.map((scene) => {
+      const generateShots = (blueprint.shotsByBeat[scene.id] ?? []).filter((s) => s.decision.action === "generate");
+      if (generateShots.length === 0) return scene;
+
+      const resolution = prioritizeBeatBackground(checklist?.items ?? [], scene.id, checklistStatus, generateShots, queue, unifiedAssets, visualMemory);
+      if (resolution.uploadedPublicPath) return scene; // already composited by composeProject above
+
+      const generatedLayers = bindGeneratedShotsToScene(resolution.shotResolutions);
+      if (generatedLayers.length === 0) return scene;
+
+      return { ...scene, layers: [...generatedLayers, ...scene.layers] };
+    });
+  }
 
   const config: ProjectConfig = {
     meta: {

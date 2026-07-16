@@ -2,7 +2,12 @@ import fs from "fs";
 import path from "path";
 import { STUDIO_ROOT, PUBLIC_DIR } from "./paths";
 import { readAssetOverrides, validateAssetOverrides, overrideKey } from "./assetOverrides";
+import { readAssetChecklist, readChecklistStatus } from "./assetChecklist";
+import { readProductionBlueprint } from "./production";
+import { readGenerationQueue, readUnifiedAssets } from "./generation";
+import { readVisualMemory } from "./visualMemory";
 import { createDefaultAssetEngine } from "@engine/asset-engine/AssetEngine";
+import { prioritizeBeatBackground } from "@engine/asset-resolver/AssetPrioritizer";
 import type { ProjectConfig } from "@engine/types";
 
 export interface AssetReportRow {
@@ -125,6 +130,101 @@ function buildRow(
     status,
     reason,
   };
+}
+
+export interface GeneratedShotGap {
+  beatId: string;
+  reason: string;
+}
+
+/**
+ * The Phase 5.1 companion gate to the asset-resolver report above: for every beat whose
+ * blueprint shots are *all* `generate`-decision and *none* resolve above the placeholder tier
+ * (no upload, no approved/reused/visual-memory generated asset), this is a truly missing
+ * background — surfaced the same way a missing required checklist item is, not silently
+ * rendered as an empty background. Beats with no blueprint coverage, or that already resolve via
+ * an upload or any generated tier, are not gaps — this only catches the fully-missing case,
+ * matching the strictness the checklist gate already applies.
+ */
+export function generateGeneratedShotGaps(projectId: string, config: ProjectConfig): GeneratedShotGap[] {
+  const blueprint = readProductionBlueprint(projectId);
+  if (!blueprint) return [];
+
+  const checklist = readAssetChecklist(projectId);
+  const checklistStatus = readChecklistStatus(projectId);
+  const queue = readGenerationQueue(projectId);
+  const unifiedAssets = readUnifiedAssets(projectId);
+  const visualMemory = readVisualMemory(projectId);
+
+  const gaps: GeneratedShotGap[] = [];
+  for (const scene of config.scenes) {
+    const generateShots = (blueprint.shotsByBeat[scene.id] ?? []).filter((s) => s.decision.action === "generate");
+    if (generateShots.length === 0) continue;
+
+    const resolution = prioritizeBeatBackground(checklist?.items ?? [], scene.id, checklistStatus, generateShots, queue, unifiedAssets, visualMemory);
+    if (resolution.uploadedPublicPath) continue;
+
+    const allMissing = resolution.shotResolutions.every((r) => r.resolved.source === "missing");
+    if (allMissing) {
+      gaps.push({ beatId: scene.id, reason: `${generateShots.length} shot(s) planned for this beat have no uploaded background and no usable generated asset (none approved, reused, or in visual memory).` });
+    }
+  }
+  return gaps;
+}
+
+export interface GeneratedAssetSummary {
+  beatsWithBlueprintShots: number;
+  beatsUsingUploadedBackground: number;
+  generatedApprovedCount: number;
+  generatedReusedCount: number;
+  visualMemoryHitCount: number;
+  missingCount: number;
+  providersUsed: string[];
+}
+
+/** Real per-beat resolution counts for the Production Report — every field is a tally over the
+ * same `prioritizeBeatBackground` resolution `generateGeneratedShotGaps` and `buildProjectConfig`
+ * already compute, not a separately-invented number. */
+export function computeGeneratedAssetSummary(projectId: string, config: ProjectConfig): GeneratedAssetSummary {
+  const blueprint = readProductionBlueprint(projectId);
+  const summary: GeneratedAssetSummary = {
+    beatsWithBlueprintShots: 0,
+    beatsUsingUploadedBackground: 0,
+    generatedApprovedCount: 0,
+    generatedReusedCount: 0,
+    visualMemoryHitCount: 0,
+    missingCount: 0,
+    providersUsed: [],
+  };
+  if (!blueprint) return summary;
+
+  const checklist = readAssetChecklist(projectId);
+  const checklistStatus = readChecklistStatus(projectId);
+  const queue = readGenerationQueue(projectId);
+  const unifiedAssets = readUnifiedAssets(projectId);
+  const visualMemory = readVisualMemory(projectId);
+  const providers = new Set<string>();
+
+  for (const scene of config.scenes) {
+    const generateShots = (blueprint.shotsByBeat[scene.id] ?? []).filter((s) => s.decision.action === "generate");
+    if (generateShots.length === 0) continue;
+    summary.beatsWithBlueprintShots++;
+
+    const resolution = prioritizeBeatBackground(checklist?.items ?? [], scene.id, checklistStatus, generateShots, queue, unifiedAssets, visualMemory);
+    if (resolution.uploadedPublicPath) {
+      summary.beatsUsingUploadedBackground++;
+      continue;
+    }
+    for (const { resolved } of resolution.shotResolutions) {
+      if (resolved.source === "generated_approved") summary.generatedApprovedCount++;
+      else if (resolved.source === "generated_reused") summary.generatedReusedCount++;
+      else if (resolved.source === "visual_memory") summary.visualMemoryHitCount++;
+      else summary.missingCount++;
+      if (resolved.provider) providers.add(resolved.provider);
+    }
+  }
+  summary.providersUsed = [...providers];
+  return summary;
 }
 
 /** Plain-text rendering matching the exact requested report format — one block per asset

@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "directorModeId": "sarion",
+    "platform": "shorts",
+    "goal": "retention",
+    "generatedAt": "2026-07-16T11:23:40.323Z",
+    "revisionCount": 1
+  },
+  "beats": [
+    {
+      "beatId": "beat-1",
+      "camera": {
+        "primaryMove": "push",
+        "speed": "fast",
+        "allowShake": false,
+        "focusDiscipline": "always-sharp"
+      },
+      "typography": {
+        "weight": "black",
+        "caseStyle": "upper",
+        "emphasisStyle": "glow",
+        "maxWordsOnScreen": 6
+      },
+      "editing": {
+        "transitionId": "flashWhite",
+        "cutDurationFrames": 42,
+        "sceneDensity": "dense"
+      },
+      "attentionScore": 99,
+      "predictedDrop": false,
+      "interruptSuggested": false,
+      "audioEmphasis": "impact",
+      "brandViolations": []
+    },
+    {
+      "beatId": "beat-2",
+      "camera": {
+        "primaryMove": "zoom",
+        "speed": "fast",
+        "allowShake": false,
+        "focusDiscipline": "always-sharp"
+      },
+      "typography": {
+        "weight": "black",
+        "caseStyle": "upper",
+        "emphasisStyle": "glow",
+        "maxWordsOnScreen": 6
+      },
+      "editing": {
+        "transitionId": "flashWhite",
+        "cutDurationFrames": 46,
+        "sceneDensity": "dense"
+      },
+      "attentionScore": 96,
+      "predictedDrop": false,
+      "interruptSuggested": false,
+      "audioEmphasis": "swell",
+      "brandViolations": []
+    },
+    {
+      "beatId": "beat-3",
+      "camera": {
+        "primaryMove": "push",
+        "speed": "fast",
+        "allowShake": false,
+        "focusDiscipline": "always-sharp"
+      },
+      "typography": {
+        "weight": "black",
+        "caseStyle": "upper",
+        "emphasisStyle": "glow",
+        "maxWordsOnScreen": 6
+      },
+      "editing": {
+        "transitionId": "flashWhite",
+        "cutDurationFrames": 42,
+        "sceneDensity": "dense"
+      },
+      "attentionScore": 100,
+      "predictedDrop": false,
+      "interruptSuggested": false,
+      "audioEmphasis": "impact",
+      "brandViolations": [
+        "CTA beat \"beat-3\" does not feature the brand logo (\"I Built an AI That Creates Professional Videos in Minutes\") among its suggested assets"
+      ],
+      "primaryAssetOverride": "I Built an AI That Creates Professional Videos in Minutes"
+    }
+  ],
+  "attentionCurve": [
+    {
+      "second": 0,
+      "attention": 100
+    },
+    {
+      "second": 1,
+      "attention": 99
+    },
+    {
+      "second": 2,
+      "attention": 99
+    },
+    {
+      "second": 3,
+      "attention": 99
+    },
+    {
+      "second": 4,
+      "attention": 98
+    },
+    {
+      "second": 5,
+      "attention": 100
+    },
+    {
+      "second": 6,
+      "attention": 99
+    },
+    {
+      "second": 7,
+      "attention": 99
+    },
+    {
+      "second": 8,
+      "attention": 99
+    },
+    {
+      "second": 9,
+      "attention": 99
+    },
+    {
+      "second": 10,
+      "attention": 98
+    },
+    {
+      "second": 11,
+      "attention": 98
+    },
+    {
+      "second": 12,
+      "attention": 98
+    },
+    {
+      "second": 13,
+      "attention": 97
+    },
+    {
+      "second": 14,
+      "attention": 97
+    },
+    {
+      "second": 15,
+      "attention": 97
+    },
+    {
+      "second": 16,
+      "attention": 96
+    },
+    {
+      "second": 17,
+      "attention": 96
+    },
+    {
+      "second": 18,
+      "attention": 96
+    },
+    {
+      "second": 19,
+      "attention": 96
+    },
+    {
+      "second": 20,
+      "attention": 95
+    },
+    {
+      "second": 21,
+      "attention": 95
+    },
+    {
+      "second": 22,
+      "attention": 95
+    },
+    {
+      "second": 23,
+      "attention": 94
+    },
+    {
+      "second": 24,
+      "attention": 94
+    },
+    {
+      "second": 25,
+      "attention": 94
+    },
+    {
+      "second": 26,
+      "attention": 93
+    },
+    {
+      "second": 27,
+      "attention": 93
+    },
+    {
+      "second": 28,
+      "attention": 93
+    },
+    {
+      "second": 29,
+      "attention": 92
+    },
+    {
+      "second": 30,
+      "attention": 92
+    },
+    {
+      "second": 31,
+      "attention": 92
+    },
+    {
+      "second": 32,
+      "attention": 91
+    },
+    {
+      "second": 33,
+      "attention": 100
+    },
+    {
+      "second": 34,
+      "attention": 100
+    },
+    {
+      "second": 35,
+      "attention": 99
+    }
+  ],
+  "thumbnail": {
+    "composition": "ruleOfThirds",
+    "focalPoint": "Arrow Down",
+    "text": "WHAT IF YOU COULD",
+    "emotion": "curiosity",
+    "contrastStrategy": "bright glowing subject against a dark background",
+    "negativeSpacePercent": 25,
+    "safeCropNote": "Keep primary text/logo within 88% width x 23% height, centered at (50%, 66%) — clear of platform UI overlays (mute button, profile icon, progress bar)."
+  },
+  "audio": {
+    "musicEnergyCurve": [
+      {
+        "second": 0,
+        "energy": 0.9
+      },
+      {
+        "second": 4.72,
+        "energy": 0.9
+      },
+      {
+        "second": 33.08,
+        "energy": 0.9
+      }
+    ],
+    "sfxPlacements": [
+      {
+        "atSecond": 0,
+        "type": "impact"
+      },
+      {
+        "atSecond": 4.72,
+        "type": "whoosh"
+      },
+      {
+        "atSecond": 28.02,
+        "type": "riser"
+      },
+      {
+        "atSecond": 33.08,
+        "type": "impact"
+      },
+      {
+        "atSecond": 32.78,
+        "type": "silence_cut"
+      }
+    ],
+    "silenceMoments": [
+      32.78
+    ],
+    "beatDrops": [
+      0,
+      33.08
+    ]
+  },
+  "critique": [
+    {
+      "category": "scene_imbalance",
+      "beatId": "beat-2",
+      "severity": "medium",
+      "message": "Beat \"beat-2\" (23.7s) is disproportionately long vs. the video's median beat length (3.8s).",
+      "recommendation": "Split this beat into two, or trim the underlying transcript segment."
+    },
+    {
+      "category": "weak_cta",
+      "beatId": "beat-3",
+      "severity": "high",
+      "message": "CTA beat has brand violations: CTA beat \"beat-3\" does not feature the brand logo (\"I Built an AI That Creates Professional Videos in Minutes\") among its suggested assets",
+      "recommendation": "Ensure the CTA beat features the brand's own logo asset, not a generic placeholder."
+    }
+  ],
+  "scores": {
+    "overall": 96,
+    "hook": 100,
+    "retention": 98,
+    "visualQuality": 100,
+    "motionQuality": 100,
+    "storyQuality": 93,
+    "brandConsistency": 90,
+    "thumbnailQuality": 100,
+    "ctaStrength": 85
+  },
+  "qualityGate": {
+    "passed": true,
+    "blockingReasons": []
+  },
+  "revisionHistory": [
+    {
+      "iteration": 1,
+      "scoresBefore": {
+        "overall": 90,
+        "hook": 100,
+        "retention": 98,
+        "visualQuality": 79,
+        "motionQuality": 100,
+        "storyQuality": 72,
+        "brandConsistency": 90,
+        "thumbnailQuality": 100,
+        "ctaStrength": 85
+      },
+      "actions": [
+        {
+          "beatId": "beat-1",
+          "field": "typography",
+          "from": "4",
+          "to": "6",
+          "reason": "Beat \"beat-1\" headline has 6 words but the directed typography caps this beat at 4."
+        },
+        {
+          "beatId": "beat-2",
+          "field": "typography",
+          "from": "4",
+          "to": "6",
+          "reason": "Beat \"beat-2\" headline has 6 words but the directed typography caps this beat at 4."
+        },
+        {
+          "beatId": "beat-3",
+          "field": "typography",
+          "from": "3",
+          "to": "6",
+          "reason": "Beat \"beat-3\" headline has 6 words but the directed typography caps this beat at 3."
+        },
+        {
+          "beatId": "beat-3",
+          "field": "asset",
+          "from": "",
+          "to": "__brand_logo__",
+          "reason": "CTA beat has brand violations: CTA beat \"beat-3\" does not feature the brand logo (\"I Built an AI That Creates Professional Videos in Minutes\") among its suggested assets"
+        }
+      ],
+      "scoresAfter": {
+        "overall": 96,
+        "hook": 100,
+        "retention": 98,
+        "visualQuality": 100,
+        "motionQuality": 100,
+        "storyQuality": 93,
+        "brandConsistency": 90,
+        "thumbnailQuality": 100,
+        "ctaStrength": 85
+      }
+    }
+  ]
+}

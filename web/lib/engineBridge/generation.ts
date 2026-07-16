@@ -3,7 +3,7 @@ import path from "path";
 import { generationQueuePath, generationCachePath, generationHistoryPath, getWizardAnswers } from "./projects";
 import { PUBLIC_DIR } from "./paths";
 import { readProductionBlueprint } from "./production";
-import { readVisualMemory } from "./visualMemory";
+import { readVisualMemory, writeVisualMemory } from "./visualMemory";
 import { getSettings } from "./settings";
 import { createJob, updateStage, completeJob, getJob } from "./jobs";
 import { buildBrandStyleDescriptor } from "@engine/brand-style/BrandStyleEngine";
@@ -15,8 +15,10 @@ import { reviewGenerationV2 } from "@engine/generation-critic/GenerationCriticV2
 import { route } from "@engine/provider-layer/ProviderRouter";
 import { nextCandidate, allExhausted } from "@engine/provider-layer/ProviderFallbackManager";
 import { buildProviderRegistry, executeProvider } from "./providerRegistration";
+import { recordGeneratedShot } from "@engine/visual-memory/VisualMemoryStore";
 import type { GenerationQueueItem, GenerationResult, GenerationModality } from "@engine/generation-engine/types";
 import type { Capability, RoutingMode, UnifiedAsset } from "@engine/provider-layer/types";
+import type { ProductionShot } from "@engine/director-ai/types";
 import type { Job } from "./types";
 
 const MODEL_ID = "adapter-registry-default";
@@ -157,6 +159,10 @@ export async function runGenerationForProject(projectId: string): Promise<{ job:
   });
 
   const allRequests = planGenerationRequests(blueprint, brandStyle, visualMemory);
+  const shotsById = new Map<string, ProductionShot>();
+  for (const shots of Object.values(blueprint.shotsByBeat)) {
+    for (const shot of shots) shotsById.set(shot.id, shot);
+  }
   const job = createJob(projectId, "generation", allRequests.map((r) => r.shotId));
   const registry = buildProviderRegistry();
   const routingMode = settings.providerRoutingMode;
@@ -167,6 +173,7 @@ export async function runGenerationForProject(projectId: string): Promise<{ job:
   let cache = readGenerationCache(projectId);
   let history = readGenerationHistory(projectId);
   let unifiedAssets = readUnifiedAssets(projectId);
+  let memoryDoc = visualMemory;
   const queue: GenerationQueueItem[] = [];
 
   const toProcess = allRequests.filter((r) => !priorSucceeded.has(r.id));
@@ -224,6 +231,26 @@ export async function runGenerationForProject(projectId: string): Promise<{ job:
       history = appendHistory(history, historyEntry);
       unifiedAssets = [...unifiedAssets, { ...processed.asset, qualityScore: review.score.overall }];
 
+      // Real reuse-detection data for `src/asset-resolver`'s "visual memory" fallback tier —
+      // only written for genuinely successful, non-cached generations against a real file.
+      const originatingShot = shotsById.get(request.shotId);
+      if (finalResult.status === "ok" && finalResult.publicPath && originatingShot && originatingShot.decision.action === "generate") {
+        memoryDoc = recordGeneratedShot(memoryDoc, {
+          shotId: originatingShot.id,
+          beatId: originatingShot.beatId,
+          characterIds: request.characterIds,
+          environmentId: request.environmentId,
+          propIds: [],
+          shotType: originatingShot.shotType,
+          lighting: originatingShot.lighting,
+          contentKey: originatingShot.decision.contentKey,
+          generatedAt: finalResult.createdAt,
+          publicPath: finalResult.publicPath,
+          reuseCount: 0,
+          lastUsedAt: null,
+        });
+      }
+
       const queueItem: GenerationQueueItem = {
         id: request.id,
         request,
@@ -247,6 +274,7 @@ export async function runGenerationForProject(projectId: string): Promise<{ job:
   writeJson(generationHistoryPath(projectId), history);
   writeJson(generationQueuePath(projectId), queue);
   writeJson(unifiedAssetsPath(projectId), unifiedAssets);
+  if (memoryDoc !== visualMemory) writeVisualMemory(projectId, memoryDoc);
 
   completeJob(job.id, { requestCount: allRequests.length, summary: summarizeHistory(history) });
 

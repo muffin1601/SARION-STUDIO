@@ -16,6 +16,13 @@ export interface GeneratedShotRecord {
    * key `ShotDecisionEngine` uses to detect "this exact shot already exists." */
   contentKey: string;
   generatedAt: string;
+  /** Where the generated file actually lives — absent for records written before this field
+   * existed, or if generation never produced a real file. The join key `SceneAssetBinder` uses
+   * for the "Visual Memory" reuse tier when no direct `generation-queue.json`/`unified-assets.json`
+   * record exists for the current blueprint's shot ids (e.g. the blueprint was regenerated). */
+  publicPath: string | null;
+  reuseCount: number;
+  lastUsedAt: string | null;
 }
 
 export interface VisualMemoryDocument {

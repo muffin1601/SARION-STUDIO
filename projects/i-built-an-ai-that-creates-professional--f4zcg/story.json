@@ -1,0 +1,846 @@
+{
+  "meta": {
+    "platform": "shorts",
+    "themeId": "sarion",
+    "motionPackId": "premium-motion",
+    "sceneTemplateId": "news",
+    "totalDurationSeconds": 34.63,
+    "generatedAt": "2026-07-16T11:23:40.318Z"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "text": "What if you could create an entire YouTube video without touching a video editor?",
+      "start": 0,
+      "end": 4.42,
+      "words": [
+        {
+          "word": "What",
+          "start": 0,
+          "end": 0.22
+        },
+        {
+          "word": "if",
+          "start": 0.22,
+          "end": 0.34
+        },
+        {
+          "word": "you",
+          "start": 0.34,
+          "end": 0.46
+        },
+        {
+          "word": "could",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "word": "create",
+          "start": 0.62,
+          "end": 0.94
+        },
+        {
+          "word": "an",
+          "start": 0.94,
+          "end": 1.22
+        },
+        {
+          "word": "entire",
+          "start": 1.22,
+          "end": 1.7
+        },
+        {
+          "word": "YouTube",
+          "start": 1.7,
+          "end": 2.1
+        },
+        {
+          "word": "video",
+          "start": 2.1,
+          "end": 2.56
+        },
+        {
+          "word": "without",
+          "start": 2.56,
+          "end": 3.16
+        },
+        {
+          "word": "touching",
+          "start": 3.16,
+          "end": 3.56
+        },
+        {
+          "word": "a",
+          "start": 3.56,
+          "end": 3.74
+        },
+        {
+          "word": "video",
+          "start": 3.74,
+          "end": 4
+        },
+        {
+          "word": "editor?",
+          "start": 4,
+          "end": 4.42
+        }
+      ],
+      "hook": {
+        "type": "question",
+        "confidence": 0.9
+      },
+      "emotions": [
+        {
+          "emotion": "curiosity",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "curiosity",
+      "topics": [],
+      "informationDensity": 0.175,
+      "narrativePurpose": "hook"
+    },
+    {
+      "index": 1,
+      "text": "Most creators spend hours writing scripts, searching for stock footage, adding animations, syncing voiceovers, and editing everything together.",
+      "start": 4.72,
+      "end": 12.8,
+      "words": [
+        {
+          "word": "Most",
+          "start": 4.72,
+          "end": 4.94
+        },
+        {
+          "word": "creators",
+          "start": 4.94,
+          "end": 5.26
+        },
+        {
+          "word": "spend",
+          "start": 5.26,
+          "end": 5.58
+        },
+        {
+          "word": "hours",
+          "start": 5.58,
+          "end": 5.9
+        },
+        {
+          "word": "writing",
+          "start": 5.9,
+          "end": 6.38
+        },
+        {
+          "word": "scripts,",
+          "start": 6.38,
+          "end": 6.82
+        },
+        {
+          "word": "searching",
+          "start": 7.04,
+          "end": 7.3
+        },
+        {
+          "word": "for",
+          "start": 7.3,
+          "end": 7.6
+        },
+        {
+          "word": "stock",
+          "start": 7.6,
+          "end": 7.88
+        },
+        {
+          "word": "footage,",
+          "start": 7.88,
+          "end": 8.24
+        },
+        {
+          "word": "adding",
+          "start": 8.44,
+          "end": 8.78
+        },
+        {
+          "word": "animations,",
+          "start": 8.78,
+          "end": 9.46
+        },
+        {
+          "word": "syncing",
+          "start": 9.82,
+          "end": 10.18
+        },
+        {
+          "word": "voiceovers,",
+          "start": 10.18,
+          "end": 10.78
+        },
+        {
+          "word": "and",
+          "start": 11.1,
+          "end": 11.34
+        },
+        {
+          "word": "editing",
+          "start": 11.34,
+          "end": 11.8
+        },
+        {
+          "word": "everything",
+          "start": 11.8,
+          "end": 12.36
+        },
+        {
+          "word": "together.",
+          "start": 12.36,
+          "end": 12.8
+        }
+      ],
+      "hook": {
+        "type": "bold_claim",
+        "confidence": 0.55
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.475,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 2,
+      "text": "That's why I built Sarian Studio.",
+      "start": 13.1,
+      "end": 14.96,
+      "words": [
+        {
+          "word": "That's",
+          "start": 13.1,
+          "end": 13.38
+        },
+        {
+          "word": "why",
+          "start": 13.38,
+          "end": 13.58
+        },
+        {
+          "word": "I",
+          "start": 13.58,
+          "end": 13.84
+        },
+        {
+          "word": "built",
+          "start": 13.84,
+          "end": 14.14
+        },
+        {
+          "word": "Sarian",
+          "start": 14.14,
+          "end": 14.58
+        },
+        {
+          "word": "Studio.",
+          "start": 14.58,
+          "end": 14.96
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "curiosity",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "curiosity",
+      "topics": [],
+      "informationDensity": 0.075,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 3,
+      "text": "Just enter your topic, and it generates the script.",
+      "start": 15.46,
+      "end": 18.12,
+      "words": [
+        {
+          "word": "Just",
+          "start": 15.46,
+          "end": 15.7
+        },
+        {
+          "word": "enter",
+          "start": 15.7,
+          "end": 16.04
+        },
+        {
+          "word": "your",
+          "start": 16.04,
+          "end": 16.26
+        },
+        {
+          "word": "topic,",
+          "start": 16.26,
+          "end": 16.58
+        },
+        {
+          "word": "and",
+          "start": 16.82,
+          "end": 17.04
+        },
+        {
+          "word": "it",
+          "start": 17.04,
+          "end": 17.2
+        },
+        {
+          "word": "generates",
+          "start": 17.2,
+          "end": 17.56
+        },
+        {
+          "word": "the",
+          "start": 17.56,
+          "end": 17.86
+        },
+        {
+          "word": "script.",
+          "start": 17.86,
+          "end": 18.12
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.196,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 4,
+      "text": "Plans every scene, selects the right visuals, creates cinematic motion, adds subtitles, and renders a complete video automatically.",
+      "start": 18.7,
+      "end": 25.98,
+      "words": [
+        {
+          "word": "Plans",
+          "start": 18.7,
+          "end": 18.7
+        },
+        {
+          "word": "every",
+          "start": 18.7,
+          "end": 19.12
+        },
+        {
+          "word": "scene,",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "word": "selects",
+          "start": 19.68,
+          "end": 19.94
+        },
+        {
+          "word": "the",
+          "start": 19.94,
+          "end": 20.24
+        },
+        {
+          "word": "right",
+          "start": 20.24,
+          "end": 20.44
+        },
+        {
+          "word": "visuals,",
+          "start": 20.44,
+          "end": 20.84
+        },
+        {
+          "word": "creates",
+          "start": 21.14,
+          "end": 21.38
+        },
+        {
+          "word": "cinematic",
+          "start": 21.38,
+          "end": 21.88
+        },
+        {
+          "word": "motion,",
+          "start": 21.88,
+          "end": 22.38
+        },
+        {
+          "word": "adds",
+          "start": 22.62,
+          "end": 22.8
+        },
+        {
+          "word": "subtitles,",
+          "start": 22.8,
+          "end": 23.32
+        },
+        {
+          "word": "and",
+          "start": 23.64,
+          "end": 23.76
+        },
+        {
+          "word": "renders",
+          "start": 23.76,
+          "end": 24.18
+        },
+        {
+          "word": "a",
+          "start": 24.18,
+          "end": 24.44
+        },
+        {
+          "word": "complete",
+          "start": 24.44,
+          "end": 24.8
+        },
+        {
+          "word": "video",
+          "start": 24.8,
+          "end": 25.34
+        },
+        {
+          "word": "automatically.",
+          "start": 25.34,
+          "end": 25.98
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.475,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 5,
+      "text": "From idea to finished video in just minutes.",
+      "start": 26.54,
+      "end": 29.52,
+      "words": [
+        {
+          "word": "From",
+          "start": 26.54,
+          "end": 26.72
+        },
+        {
+          "word": "idea",
+          "start": 26.72,
+          "end": 27.22
+        },
+        {
+          "word": "to",
+          "start": 27.22,
+          "end": 27.6
+        },
+        {
+          "word": "finished",
+          "start": 27.6,
+          "end": 27.92
+        },
+        {
+          "word": "video",
+          "start": 27.92,
+          "end": 28.38
+        },
+        {
+          "word": "in",
+          "start": 28.38,
+          "end": 28.78
+        },
+        {
+          "word": "just",
+          "start": 28.78,
+          "end": 29.14
+        },
+        {
+          "word": "minutes.",
+          "start": 29.14,
+          "end": 29.52
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.1,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 6,
+      "text": "This is the future of AI -powered content creation.",
+      "start": 30,
+      "end": 32.6,
+      "words": [
+        {
+          "word": "This",
+          "start": 30,
+          "end": 30.22
+        },
+        {
+          "word": "is",
+          "start": 30.22,
+          "end": 30.38
+        },
+        {
+          "word": "the",
+          "start": 30.38,
+          "end": 30.52
+        },
+        {
+          "word": "future",
+          "start": 30.52,
+          "end": 30.76
+        },
+        {
+          "word": "of",
+          "start": 30.76,
+          "end": 31
+        },
+        {
+          "word": "AI",
+          "start": 31,
+          "end": 31.3
+        },
+        {
+          "word": "-powered",
+          "start": 31.3,
+          "end": 31.6
+        },
+        {
+          "word": "content",
+          "start": 31.6,
+          "end": 32.08
+        },
+        {
+          "word": "creation.",
+          "start": 32.08,
+          "end": 32.6
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.113,
+      "narrativePurpose": "why"
+    },
+    {
+      "index": 7,
+      "text": "Follow Sarian to see what's coming next.",
+      "start": 33.08,
+      "end": 34.9,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 33.08,
+          "end": 33.16
+        },
+        {
+          "word": "Sarian",
+          "start": 33.16,
+          "end": 33.5
+        },
+        {
+          "word": "to",
+          "start": 33.5,
+          "end": 33.9
+        },
+        {
+          "word": "see",
+          "start": 33.9,
+          "end": 34.08
+        },
+        {
+          "word": "what's",
+          "start": 34.08,
+          "end": 34.32
+        },
+        {
+          "word": "coming",
+          "start": 34.32,
+          "end": 34.52
+        },
+        {
+          "word": "next.",
+          "start": 34.52,
+          "end": 34.9
+        }
+      ],
+      "hook": {
+        "type": "none",
+        "confidence": 0
+      },
+      "emotions": [
+        {
+          "emotion": "neutral",
+          "intensity": 1
+        }
+      ],
+      "dominantEmotion": "neutral",
+      "topics": [],
+      "informationDensity": 0.087,
+      "narrativePurpose": "cta"
+    }
+  ],
+  "acts": [
+    {
+      "id": "act-1",
+      "name": "setup",
+      "beatIds": [
+        "beat-1",
+        "beat-2"
+      ],
+      "start": 0,
+      "end": 32.6
+    },
+    {
+      "id": "act-2",
+      "name": "resolution",
+      "beatIds": [
+        "beat-3"
+      ],
+      "start": 33.08,
+      "end": 34.9
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat-1",
+      "purpose": "hook",
+      "sentenceIndexes": [
+        0
+      ],
+      "start": 0,
+      "end": 3.7569999999999997,
+      "dominantEmotion": "curiosity",
+      "intensity": 1,
+      "pace": "fast",
+      "hook": {
+        "type": "question",
+        "confidence": 0.9
+      },
+      "headline": "WHAT IF YOU COULD CREATE ENTIRE",
+      "suggestedAssets": [
+        {
+          "assetType": "icon",
+          "assetName": "Arrow Down",
+          "role": "primary"
+        }
+      ],
+      "camera": {
+        "type": "push",
+        "speed": "fast"
+      },
+      "motion": {
+        "animationPresetId": "bounce",
+        "intensity": "standard"
+      },
+      "typography": {
+        "fontSizeScale": 1.1,
+        "density": "dense",
+        "emphasisBoost": true
+      },
+      "transitionInPresetId": "swipeLeft",
+      "patternInterrupts": [
+        {
+          "atSecond": 2,
+          "type": "camera_movement",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        }
+      ]
+    },
+    {
+      "id": "beat-2",
+      "purpose": "why",
+      "sentenceIndexes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": 4.72,
+      "end": 28.418,
+      "dominantEmotion": "neutral",
+      "intensity": 1,
+      "pace": "fast",
+      "hook": {
+        "type": "bold_claim",
+        "confidence": 0.55
+      },
+      "headline": "MOST CREATORS SPEND HOURS WRITING SCRIPTS,",
+      "suggestedAssets": [
+        {
+          "assetType": "money",
+          "assetName": "Price Card",
+          "role": "primary"
+        },
+        {
+          "assetType": "brand",
+          "assetName": "SARION",
+          "role": "supporting"
+        },
+        {
+          "assetType": "icon",
+          "assetName": "Arrow Down",
+          "role": "background"
+        }
+      ],
+      "camera": {
+        "type": "tracking",
+        "speed": "fast"
+      },
+      "motion": {
+        "animationPresetId": "pop",
+        "intensity": "standard"
+      },
+      "typography": {
+        "fontSizeScale": 1.1,
+        "density": "dense",
+        "emphasisBoost": false
+      },
+      "transitionInPresetId": "swipeLeft",
+      "patternInterrupts": [
+        {
+          "atSecond": 6.72,
+          "type": "camera_movement",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 8.72,
+          "type": "zoom",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 10.72,
+          "type": "asset_swap",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 12.72,
+          "type": "motion_change",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 14.72,
+          "type": "typography_change",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 16.72,
+          "type": "particle_burst",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 18.72,
+          "type": "visual_comparison",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 20.72,
+          "type": "counter_animation",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 22.72,
+          "type": "camera_movement",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 24.72,
+          "type": "zoom",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        },
+        {
+          "atSecond": 26.72,
+          "type": "asset_swap",
+          "reason": "no visual change for 2.0s — inject a pattern interrupt to hold retention"
+        }
+      ]
+    },
+    {
+      "id": "beat-3",
+      "purpose": "cta",
+      "sentenceIndexes": [
+        7
+      ],
+      "start": 33.08,
+      "end": 34.626999999999995,
+      "dominantEmotion": "neutral",
+      "intensity": 1,
+      "pace": "fast",
+      "headline": "FOLLOW SARIAN SEE WHAT'S COMING NEXT",
+      "suggestedAssets": [
+        {
+          "assetType": "brand",
+          "assetName": "SARION",
+          "role": "primary"
+        }
+      ],
+      "camera": {
+        "type": "push",
+        "speed": "fast"
+      },
+      "motion": {
+        "animationPresetId": "overshoot",
+        "intensity": "standard"
+      },
+      "typography": {
+        "fontSizeScale": 1.1,
+        "density": "dense",
+        "emphasisBoost": false
+      },
+      "transitionInPresetId": "swipeLeft",
+      "patternInterrupts": []
+    }
+  ]
+}
