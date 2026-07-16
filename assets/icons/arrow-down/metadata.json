@@ -1,0 +1,36 @@
+{
+  "id": "arrow-down",
+  "name": "Arrow Down",
+  "category": "icons",
+  "tags": [
+    "arrow",
+    "down",
+    "decrease",
+    "direction"
+  ],
+  "keywords": [
+    "arrow pointing down",
+    "down arrow",
+    "decline"
+  ],
+  "colors": [
+    "#3EA6FF"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "sarion"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 1,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": true
+    }
+  ]
+}

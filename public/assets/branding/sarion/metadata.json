@@ -1,0 +1,45 @@
+{
+  "id": "sarion",
+  "name": "SARION",
+  "category": "branding",
+  "tags": [
+    "brand",
+    "logo",
+    "sarion",
+    "channel"
+  ],
+  "keywords": [
+    "sarion logo",
+    "sarion brand"
+  ],
+  "colors": [
+    "#00E5FF"
+  ],
+  "themes": [
+    "sarion",
+    "cyberpunk",
+    "apple"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 20,
+  "quality": "premium",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg"
+    },
+    {
+      "style": "glass",
+      "format": "svg",
+      "file": "glass.svg",
+      "transparent": true
+    },
+    {
+      "style": "neon",
+      "format": "svg",
+      "file": "neon.svg"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sarion",
+    "name": "SARION",
+    "fontSize": 66,
+    "fontWeight": 800,
+    "fontFamily": "heading",
+    "normalColor": "rgba(255,255,255,0.85)",
+    "emphasisColor": "#3EA6FF",
+    "emphasisAnimation": "scaleGlowPop",
+    "position": "bottom",
+    "wordsPerLine": 4
+  },
+  {
+    "id": "hormozi",
+    "name": "Alex Hormozi",
+    "fontSize": 78,
+    "fontWeight": 900,
+    "fontFamily": "heading",
+    "normalColor": "#FFFFFF",
+    "emphasisColor": "#00D64B",
+    "emphasisAnimation": "shakePop",
+    "position": "center",
+    "wordsPerLine": 2
+  },
+  {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "fontSize": 84,
+    "fontWeight": 900,
+    "fontFamily": "heading",
+    "normalColor": "#FFFFFF",
+    "emphasisColor": "#FFD400",
+    "emphasisAnimation": "bounceHighlight",
+    "position": "center",
+    "wordsPerLine": 2
+  },
+  {
+    "id": "aliabdaal",
+    "name": "Ali Abdaal",
+    "fontSize": 58,
+    "fontWeight": 700,
+    "fontFamily": "body",
+    "normalColor": "rgba(255,255,255,0.9)",
+    "emphasisColor": "#FFC24B",
+    "emphasisAnimation": "underlineSlide",
+    "position": "bottom",
+    "wordsPerLine": 5
+  },
+  {
+    "id": "futurepedia",
+    "name": "Futurepedia",
+    "fontSize": 62,
+    "fontWeight": 800,
+    "fontFamily": "heading",
+    "normalColor": "#FFFFFF",
+    "emphasisColor": "#7C5CFF",
+    "emphasisAnimation": "scaleGlowPop",
+    "position": "bottom",
+    "wordsPerLine": 4
+  },
+  {
+    "id": "apple-minimal",
+    "name": "Apple Minimal",
+    "fontSize": 52,
+    "fontWeight": 600,
+    "fontFamily": "body",
+    "normalColor": "rgba(255,255,255,0.75)",
+    "emphasisColor": "#FFFFFF",
+    "emphasisAnimation": "underlineSlide",
+    "position": "bottom",
+    "wordsPerLine": 6
+  }
+]

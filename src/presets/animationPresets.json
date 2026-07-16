@@ -1,0 +1,84 @@
+[
+  { "id": "fadeIn", "label": "Fade", "durationFrames": 12,
+    "properties": [{ "property": "opacity", "from": 0, "to": 1 }] },
+
+  { "id": "slideUp", "label": "Slide Up", "durationFrames": 14,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "translateY", "from": 40, "to": 0 }
+    ],
+    "spring": { "damping": 14, "stiffness": 200 } },
+
+  { "id": "pop", "label": "Pop", "durationFrames": 10,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "scale", "from": 0.6, "to": 1 }
+    ],
+    "spring": { "damping": 9, "stiffness": 280 } },
+
+  { "id": "bounce", "label": "Bounce", "durationFrames": 18,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "translateY", "from": -60, "to": 0 },
+      { "property": "scale", "from": 0.8, "to": 1 }
+    ],
+    "spring": { "damping": 6, "stiffness": 260 } },
+
+  { "id": "elastic", "label": "Elastic", "durationFrames": 22,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "scale", "from": 0.3, "to": 1 }
+    ],
+    "spring": { "damping": 5, "stiffness": 240, "mass": 0.8 } },
+
+  { "id": "scaleGlowPop", "label": "Scale + Glow Pop", "durationFrames": 12,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "scale", "from": 0.7, "to": 1.25 },
+      { "property": "glow", "from": 0, "to": 1 }
+    ],
+    "spring": { "damping": 8, "stiffness": 300 } },
+
+  { "id": "shakePop", "label": "Shake + Pop", "durationFrames": 10,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "scale", "from": 0.6, "to": 1.15 },
+      { "property": "rotate", "from": -4, "to": 0 }
+    ],
+    "spring": { "damping": 6, "stiffness": 320 } },
+
+  { "id": "flipIn", "label": "Flip", "durationFrames": 16,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "rotate", "from": -90, "to": 0 }
+    ],
+    "spring": { "damping": 12, "stiffness": 200 } },
+
+  { "id": "overshoot", "label": "Overshoot", "durationFrames": 16,
+    "properties": [
+      { "property": "opacity", "from": 0, "to": 1 },
+      { "property": "scale", "from": 0.5, "to": 1 }
+    ],
+    "spring": { "damping": 4, "stiffness": 220 } },
+
+  { "id": "explosion", "label": "Particle Burst", "durationFrames": 30,
+    "properties": [
+      { "property": "opacity", "from": 1, "to": 0 },
+      { "property": "scale", "from": 0.4, "to": 2.2 }
+    ] },
+
+  { "id": "breathe", "label": "Breathe (idle)", "durationFrames": 40, "loop": true,
+    "properties": [{ "property": "scale", "from": 1, "to": 1.03 }] },
+
+  { "id": "punchZoom", "label": "Punch Zoom", "durationFrames": 8,
+    "properties": [{ "property": "scale", "from": 1, "to": 1.15 }] },
+
+  { "id": "swipeLeft", "label": "Swipe Left (transition)", "durationFrames": 10,
+    "properties": [{ "property": "translateX", "from": 0, "to": -100 }] },
+
+  { "id": "flashWhite", "label": "Flash (transition)", "durationFrames": 10,
+    "properties": [{ "property": "opacity", "from": 1, "to": 0 }] },
+
+  { "id": "maskReveal", "label": "Mask Reveal (transition)", "durationFrames": 10,
+    "properties": [{ "property": "scale", "from": 0, "to": 3 }] }
+]

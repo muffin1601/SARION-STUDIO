@@ -1,0 +1,11 @@
+{
+  "curiosity": ["wonder", "secret", "surprising", "why", "what if", "turns out", "here's why", "curious", "mystery"],
+  "excitement": ["amazing", "incredible", "love", "best", "awesome", "insane", "wow", "huge", "game changer", "finally"],
+  "fear": ["warning", "danger", "mistake", "wrong", "never", "risk", "lose", "losing", "wasting", "scam", "worst"],
+  "urgency": ["now", "today", "immediately", "before", "hurry", "limited", "last chance", "stop", "don't wait"],
+  "trust": ["proven", "tested", "verified", "real", "honest", "actually", "guarantee", "reliable"],
+  "authority": ["expert", "official", "research", "study", "data", "according to", "years of experience", "professional"],
+  "relief": ["finally", "solved", "fixed", "easy", "simple", "no more", "at last", "works"],
+  "surprise": ["shocked", "surprised", "unexpected", "didn't expect", "plot twist", "actually", "turns out"],
+  "confidence": ["will", "guaranteed", "definitely", "always", "every time", "certain", "sure"]
+}

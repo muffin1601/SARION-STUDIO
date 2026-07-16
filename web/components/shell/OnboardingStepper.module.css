@@ -1,0 +1,81 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+.heading {
+  text-align: center;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+.steps {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 96px;
+}
+
+.stepCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-default);
+  background: var(--bg-2);
+  color: var(--text-tertiary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: all var(--duration-base) var(--ease-out-premium);
+}
+
+.stepCircle.done {
+  background: color-mix(in srgb, var(--accent-success) 18%, transparent);
+  border-color: var(--accent-success);
+  color: var(--accent-success);
+}
+
+.stepCircle.active {
+  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  box-shadow: var(--glow-accent);
+}
+
+.stepLabel {
+  font-size: var(--text-2xs);
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
+.connector {
+  height: 1px;
+  width: 32px;
+  background: var(--border-default);
+  margin-top: 18px;
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "premium-motion",
+    "name": "Premium Motion",
+    "description": "Apple/Linear-grade: restrained, springy, glow-forward. Used by SARION default.",
+    "defaults": {
+      "textEnter": "slideUp",
+      "emphasisEnter": "scaleGlowPop",
+      "logoEnter": "pop",
+      "sceneTransition": "flashWhite",
+      "cameraIdle": "breathe"
+    },
+    "cameraShakeIntensity": 0.4,
+    "breathingScaleAmplitude": 0.015
+  },
+  {
+    "id": "fast-shorts",
+    "name": "Fast Shorts",
+    "description": "Maximum pattern-interrupt cadence for Shorts/Reels/TikTok retention.",
+    "defaults": {
+      "textEnter": "pop",
+      "emphasisEnter": "shakePop",
+      "logoEnter": "bounce",
+      "sceneTransition": "swipeLeft",
+      "cameraIdle": "punchZoom"
+    },
+    "cameraShakeIntensity": 1,
+    "breathingScaleAmplitude": 0.03
+  },
+  {
+    "id": "cinematic",
+    "name": "Cinematic",
+    "description": "Slower builds, elastic overshoot, minimal shake — long-form documentary feel.",
+    "defaults": {
+      "textEnter": "fadeIn",
+      "emphasisEnter": "overshoot",
+      "logoEnter": "elastic",
+      "sceneTransition": "maskReveal",
+      "cameraIdle": "breathe"
+    },
+    "cameraShakeIntensity": 0.1,
+    "breathingScaleAmplitude": 0.01
+  },
+  {
+    "id": "startup",
+    "name": "Startup",
+    "description": "Confident, punchy, product-launch energy (Linear/Stripe/Vercel keynote feel).",
+    "defaults": {
+      "textEnter": "slideUp",
+      "emphasisEnter": "scaleGlowPop",
+      "logoEnter": "flipIn",
+      "sceneTransition": "maskReveal",
+      "cameraIdle": "breathe"
+    },
+    "cameraShakeIntensity": 0.2,
+    "breathingScaleAmplitude": 0.02
+  },
+  {
+    "id": "minimal-motion",
+    "name": "Minimal",
+    "description": "Understated: fades and slides only, no shake, no particle bursts.",
+    "defaults": {
+      "textEnter": "fadeIn",
+      "emphasisEnter": "fadeIn",
+      "logoEnter": "fadeIn",
+      "sceneTransition": "flashWhite",
+      "cameraIdle": "breathe"
+    },
+    "cameraShakeIntensity": 0,
+    "breathingScaleAmplitude": 0.005
+  },
+  {
+    "id": "luxury-motion",
+    "name": "Luxury",
+    "description": "Slow elastic reveals, gold glow accents, unhurried pacing.",
+    "defaults": {
+      "textEnter": "elastic",
+      "emphasisEnter": "overshoot",
+      "logoEnter": "elastic",
+      "sceneTransition": "maskReveal",
+      "cameraIdle": "breathe"
+    },
+    "cameraShakeIntensity": 0.05,
+    "breathingScaleAmplitude": 0.008
+  }
+]

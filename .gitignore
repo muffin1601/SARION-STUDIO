@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+*.log
+.jobs/
+
+# Secrets — never commit an API key
+.env
+.env.local
+.env.*.local

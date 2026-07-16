@@ -1,0 +1,13 @@
+[
+  { "type": "question", "pattern": "\\?\\s*$", "weight": 0.9 },
+  { "type": "question", "pattern": "^(why|how|what|who|when|which|is|are|do|does|can|should)\\b", "weight": 0.6 },
+  { "type": "statistic", "pattern": "\\d+(\\.\\d+)?\\s*(%|percent)", "weight": 0.9 },
+  { "type": "statistic", "pattern": "\\$\\s?\\d+", "weight": 0.7 },
+  { "type": "warning", "pattern": "\\b(warning|stop|never|don't|beware)\\b", "weight": 0.85 },
+  { "type": "contrarian", "pattern": "\\b(actually|but|however|everyone thinks|you've been told|wrong about)\\b", "weight": 0.7 },
+  { "type": "mistake", "pattern": "\\b(mistake|wrong way|doing it wrong|biggest mistake)\\b", "weight": 0.85 },
+  { "type": "secret", "pattern": "\\b(secret|nobody tells you|hidden|trick|hack)\\b", "weight": 0.85 },
+  { "type": "top_list", "pattern": "\\b(top \\d+|\\d+ (ways|reasons|tips|things)|best \\d+)\\b", "weight": 0.8 },
+  { "type": "comparison", "pattern": "\\b(vs|versus|better than|compared to|which is better)\\b", "weight": 0.75 },
+  { "type": "bold_claim", "pattern": "\\b(best|worst|most|greatest|ultimate|only)\\b", "weight": 0.55 }
+]

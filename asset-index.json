@@ -1,0 +1,734 @@
+{
+  "generatedAt": "2026-07-16T07:35:36.419Z",
+  "assetsRoot": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets",
+  "totalAssets": 17,
+  "categories": {
+    "3d": 8,
+    "branding": 1,
+    "charts": 1,
+    "icons": 1,
+    "logos": 3,
+    "money": 2,
+    "particles": 1
+  },
+  "assets": [
+    {
+      "id": "chatgpt",
+      "name": "Chatgpt",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "chatgpt"
+      ],
+      "keywords": [
+        "chatgpt"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "webp",
+          "file": "3d.webp"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\chatgpt",
+      "autoTagged": false
+    },
+    {
+      "id": "chatgpt-logo",
+      "name": "Chatgpt Logo",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "chatgpt",
+        "logo"
+      ],
+      "keywords": [
+        "chatgpt",
+        "logo"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "png",
+          "file": "3d.png"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\chatgpt-logo",
+      "autoTagged": false
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "claude"
+      ],
+      "keywords": [
+        "claude"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "svg",
+          "file": "3d.svg"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\claude",
+      "autoTagged": false
+    },
+    {
+      "id": "claude-logo",
+      "name": "Claude logo",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "claude",
+        "logo"
+      ],
+      "keywords": [
+        "claude",
+        "logo"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "png",
+          "file": "3d.png"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\claude-logo",
+      "autoTagged": false
+    },
+    {
+      "id": "dollar",
+      "name": "dollar",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "dollar"
+      ],
+      "keywords": [
+        "dollar"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "png",
+          "file": "3d.png"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\dollar",
+      "autoTagged": false
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "gemini"
+      ],
+      "keywords": [
+        "gemini"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "svg",
+          "file": "3d.svg"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\gemini",
+      "autoTagged": false
+    },
+    {
+      "id": "gemini-logo",
+      "name": "Gemini Logo",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "gemini",
+        "logo"
+      ],
+      "keywords": [
+        "gemini",
+        "logo"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "webp",
+          "file": "3d.webp"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\gemini-logo",
+      "autoTagged": false
+    },
+    {
+      "id": "price-card",
+      "name": "Price Card",
+      "category": "3d",
+      "tags": [
+        "custom",
+        "uploaded",
+        "price",
+        "card"
+      ],
+      "keywords": [
+        "price",
+        "card"
+      ],
+      "colors": [],
+      "themes": [
+        "custom"
+      ],
+      "author": "User Upload",
+      "license": "user-provided",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "3d",
+          "format": "png",
+          "file": "3d.png"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\price-card",
+      "autoTagged": false
+    },
+    {
+      "id": "sarion",
+      "name": "SARION",
+      "category": "branding",
+      "tags": [
+        "brand",
+        "logo",
+        "sarion",
+        "channel"
+      ],
+      "keywords": [
+        "sarion logo",
+        "sarion brand"
+      ],
+      "colors": [
+        "#00E5FF"
+      ],
+      "themes": [
+        "sarion",
+        "cyberpunk",
+        "apple"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 20,
+      "quality": "premium",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg"
+        },
+        {
+          "style": "glass",
+          "format": "svg",
+          "file": "glass.svg",
+          "transparent": true
+        },
+        {
+          "style": "neon",
+          "format": "svg",
+          "file": "neon.svg"
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\branding\\sarion",
+      "autoTagged": false
+    },
+    {
+      "id": "bar-chart",
+      "name": "Bar Chart",
+      "category": "charts",
+      "tags": [
+        "chart",
+        "comparison",
+        "bars",
+        "data"
+      ],
+      "keywords": [
+        "comparison chart",
+        "bar graph"
+      ],
+      "colors": [
+        "#3EA6FF"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "sarion"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 0,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": true
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\charts\\bar-chart",
+      "autoTagged": false
+    },
+    {
+      "id": "arrow-down",
+      "name": "Arrow Down",
+      "category": "icons",
+      "tags": [
+        "arrow",
+        "down",
+        "decrease",
+        "direction"
+      ],
+      "keywords": [
+        "arrow pointing down",
+        "down arrow",
+        "decline"
+      ],
+      "colors": [
+        "#3EA6FF"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "sarion"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 1,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": true
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\icons\\arrow-down",
+      "autoTagged": false
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "logos",
+      "tags": [
+        "ai",
+        "openai",
+        "chatbot",
+        "green"
+      ],
+      "keywords": [
+        "chat gpt",
+        "gpt",
+        "openai chat"
+      ],
+      "colors": [
+        "#10A37F"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "dark",
+        "light",
+        "sarion",
+        "apple",
+        "cyberpunk"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 10,
+      "quality": "premium",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": false
+        },
+        {
+          "style": "glass",
+          "format": "svg",
+          "file": "glass.svg",
+          "transparent": true
+        },
+        {
+          "style": "dark",
+          "format": "svg",
+          "file": "dark.svg",
+          "transparent": false
+        },
+        {
+          "style": "light",
+          "format": "svg",
+          "file": "light.svg",
+          "transparent": false
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\logos\\chatgpt",
+      "autoTagged": false
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "logos",
+      "tags": [
+        "ai",
+        "anthropic",
+        "chatbot",
+        "orange"
+      ],
+      "keywords": [
+        "claude ai",
+        "anthropic claude"
+      ],
+      "colors": [
+        "#D97757"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "dark",
+        "light",
+        "sarion",
+        "apple",
+        "cyberpunk"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 10,
+      "quality": "premium",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": false
+        },
+        {
+          "style": "glass",
+          "format": "svg",
+          "file": "glass.svg",
+          "transparent": true
+        },
+        {
+          "style": "dark",
+          "format": "svg",
+          "file": "dark.svg",
+          "transparent": false
+        },
+        {
+          "style": "light",
+          "format": "svg",
+          "file": "light.svg",
+          "transparent": false
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\logos\\claude",
+      "autoTagged": false
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "logos",
+      "tags": [
+        "ai",
+        "google",
+        "chatbot",
+        "blue"
+      ],
+      "keywords": [
+        "google gemini",
+        "bard"
+      ],
+      "colors": [
+        "#4285F4"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "dark",
+        "light",
+        "sarion",
+        "apple",
+        "cyberpunk"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 10,
+      "quality": "premium",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": false
+        },
+        {
+          "style": "glass",
+          "format": "svg",
+          "file": "glass.svg",
+          "transparent": true
+        },
+        {
+          "style": "dark",
+          "format": "svg",
+          "file": "dark.svg",
+          "transparent": false
+        },
+        {
+          "style": "light",
+          "format": "svg",
+          "file": "light.svg",
+          "transparent": false
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\logos\\gemini",
+      "autoTagged": false
+    },
+    {
+      "id": "dollar-bill",
+      "name": "Dollar Bill",
+      "category": "money",
+      "tags": [
+        "money",
+        "cash",
+        "dollar",
+        "$20",
+        "price",
+        "finance"
+      ],
+      "keywords": [
+        "dollar",
+        "bill",
+        "cash",
+        "money flying",
+        "20 dollars"
+      ],
+      "colors": [
+        "#2E7D32"
+      ],
+      "themes": [
+        "flat",
+        "glass",
+        "sarion"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 5,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": true
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\money\\dollar-bill",
+      "autoTagged": false
+    },
+    {
+      "id": "price-card",
+      "name": "Price Card",
+      "category": "money",
+      "tags": [
+        "money",
+        "price",
+        "subscription",
+        "card",
+        "cost"
+      ],
+      "keywords": [
+        "price tag",
+        "subscription cost",
+        "pricing card"
+      ],
+      "colors": [
+        "#111111"
+      ],
+      "themes": [
+        "flat",
+        "glass"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 3,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": true
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\money\\price-card",
+      "autoTagged": false
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "category": "particles",
+      "tags": [
+        "particle",
+        "sparkle",
+        "glow",
+        "shine"
+      ],
+      "keywords": [
+        "sparkle particle",
+        "shine effect"
+      ],
+      "colors": [
+        "#00E5FF"
+      ],
+      "themes": [
+        "glass",
+        "sarion",
+        "cyberpunk"
+      ],
+      "author": "SARION Studio",
+      "license": "internal",
+      "priority": 0,
+      "quality": "standard",
+      "variants": [
+        {
+          "style": "flat",
+          "format": "svg",
+          "file": "flat.svg",
+          "transparent": true
+        }
+      ],
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\particles\\sparkle",
+      "autoTagged": false
+    }
+  ],
+  "scanIssues": [],
+  "validationIssues": [
+    {
+      "assetId": "chatgpt",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\chatgpt",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "chatgpt-logo",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\chatgpt-logo",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "claude",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\claude",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "claude-logo",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\claude-logo",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "dollar",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\dollar",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "gemini",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\gemini",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "gemini-logo",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\gemini-logo",
+      "severity": "warning",
+      "reason": "no colors declared"
+    },
+    {
+      "assetId": "price-card",
+      "folder": "C:\\Users\\Admin\\Desktop\\Sana\\SARI\\YT\\SARION-STUDIO\\assets\\3d\\price-card",
+      "severity": "warning",
+      "reason": "no colors declared"
+    }
+  ],
+  "duplicateIds": [],
+  "autoTaggedCount": 0
+}

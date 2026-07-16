@@ -1,0 +1,7 @@
+{
+  "aiTools": ["chatgpt", "claude", "gemini", "copilot", "midjourney", "perplexity", "sora", "gpt-4", "gpt-5", "llama", "mistral"],
+  "companies": ["openai", "anthropic", "google", "microsoft", "meta", "saryon", "sarion", "apple", "deepmind"],
+  "keywords": ["best", "worst", "free", "shocked", "surprised", "warning", "secret", "mistake", "subscribe", "smarter", "overall", "coding", "wasting"],
+  "moneyRegex": "\\$\\s?\\d+(?:[.,]\\d+)?[kKmMbB]?",
+  "numberRegex": "\\b\\d+(?:[.,]\\d+)?%?\\b"
+}

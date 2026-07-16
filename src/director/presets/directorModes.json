@@ -1,0 +1,233 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple",
+    "camera": {
+      "preferredMoves": [
+        "push",
+        "static",
+        "focus"
+      ],
+      "speedBias": "slow",
+      "allowShake": false,
+      "focusDiscipline": "shallow-dof"
+    },
+    "typography": {
+      "weight": "regular",
+      "caseStyle": "sentence",
+      "emphasisStyle": "scale",
+      "maxWordsOnScreen": 6
+    },
+    "pacing": {
+      "cutDurationFrames": 90,
+      "sceneDensity": "sparse"
+    },
+    "transitionId": "maskReveal",
+    "audio": {
+      "baseEnergy": 0.35,
+      "impactStyle": "subtle"
+    }
+  },
+  {
+    "id": "mrwhosetheboss",
+    "name": "MrWhoseTheBoss",
+    "camera": {
+      "preferredMoves": [
+        "push",
+        "tracking",
+        "shake"
+      ],
+      "speedBias": "fast",
+      "allowShake": true,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "black",
+      "caseStyle": "upper",
+      "emphasisStyle": "colorBlock",
+      "maxWordsOnScreen": 4
+    },
+    "pacing": {
+      "cutDurationFrames": 45,
+      "sceneDensity": "dense"
+    },
+    "transitionId": "swipeLeft",
+    "audio": {
+      "baseEnergy": 0.7,
+      "impactStyle": "punchy"
+    }
+  },
+  {
+    "id": "futurepedia",
+    "name": "Futurepedia",
+    "camera": {
+      "preferredMoves": [
+        "push",
+        "zoom",
+        "pan"
+      ],
+      "speedBias": "fast",
+      "allowShake": false,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "bold",
+      "caseStyle": "upper",
+      "emphasisStyle": "glow",
+      "maxWordsOnScreen": 5
+    },
+    "pacing": {
+      "cutDurationFrames": 50,
+      "sceneDensity": "dense"
+    },
+    "transitionId": "flashWhite",
+    "audio": {
+      "baseEnergy": 0.6,
+      "impactStyle": "punchy"
+    }
+  },
+  {
+    "id": "aliabdaal",
+    "name": "Ali Abdaal",
+    "camera": {
+      "preferredMoves": [
+        "push",
+        "static",
+        "pan"
+      ],
+      "speedBias": "medium",
+      "allowShake": false,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "bold",
+      "caseStyle": "sentence",
+      "emphasisStyle": "underline",
+      "maxWordsOnScreen": 7
+    },
+    "pacing": {
+      "cutDurationFrames": 75,
+      "sceneDensity": "balanced"
+    },
+    "transitionId": "maskReveal",
+    "audio": {
+      "baseEnergy": 0.45,
+      "impactStyle": "subtle"
+    }
+  },
+  {
+    "id": "business",
+    "name": "Business",
+    "camera": {
+      "preferredMoves": [
+        "static",
+        "push",
+        "pan"
+      ],
+      "speedBias": "slow",
+      "allowShake": false,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "regular",
+      "caseStyle": "title",
+      "emphasisStyle": "underline",
+      "maxWordsOnScreen": 6
+    },
+    "pacing": {
+      "cutDurationFrames": 80,
+      "sceneDensity": "balanced"
+    },
+    "transitionId": "maskReveal",
+    "audio": {
+      "baseEnergy": 0.3,
+      "impactStyle": "subtle"
+    }
+  },
+  {
+    "id": "minimal",
+    "name": "Minimal",
+    "camera": {
+      "preferredMoves": [
+        "static",
+        "pan"
+      ],
+      "speedBias": "slow",
+      "allowShake": false,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "regular",
+      "caseStyle": "sentence",
+      "emphasisStyle": "scale",
+      "maxWordsOnScreen": 8
+    },
+    "pacing": {
+      "cutDurationFrames": 100,
+      "sceneDensity": "sparse"
+    },
+    "transitionId": "maskReveal",
+    "audio": {
+      "baseEnergy": 0.2,
+      "impactStyle": "subtle"
+    }
+  },
+  {
+    "id": "luxury",
+    "name": "Luxury",
+    "camera": {
+      "preferredMoves": [
+        "orbit",
+        "pull",
+        "focus"
+      ],
+      "speedBias": "slow",
+      "allowShake": false,
+      "focusDiscipline": "shallow-dof"
+    },
+    "typography": {
+      "weight": "regular",
+      "caseStyle": "title",
+      "emphasisStyle": "glow",
+      "maxWordsOnScreen": 5
+    },
+    "pacing": {
+      "cutDurationFrames": 95,
+      "sceneDensity": "sparse"
+    },
+    "transitionId": "maskReveal",
+    "audio": {
+      "baseEnergy": 0.25,
+      "impactStyle": "subtle"
+    }
+  },
+  {
+    "id": "sarion",
+    "name": "SARION",
+    "camera": {
+      "preferredMoves": [
+        "push",
+        "zoom",
+        "tracking"
+      ],
+      "speedBias": "medium",
+      "allowShake": true,
+      "focusDiscipline": "always-sharp"
+    },
+    "typography": {
+      "weight": "black",
+      "caseStyle": "upper",
+      "emphasisStyle": "glow",
+      "maxWordsOnScreen": 5
+    },
+    "pacing": {
+      "cutDurationFrames": 60,
+      "sceneDensity": "dense"
+    },
+    "transitionId": "flashWhite",
+    "audio": {
+      "baseEnergy": 0.55,
+      "impactStyle": "punchy"
+    }
+  }
+]

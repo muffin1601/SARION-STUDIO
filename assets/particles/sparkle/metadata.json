@@ -1,0 +1,35 @@
+{
+  "id": "sparkle",
+  "name": "Sparkle",
+  "category": "particles",
+  "tags": [
+    "particle",
+    "sparkle",
+    "glow",
+    "shine"
+  ],
+  "keywords": [
+    "sparkle particle",
+    "shine effect"
+  ],
+  "colors": [
+    "#00E5FF"
+  ],
+  "themes": [
+    "glass",
+    "sarion",
+    "cyberpunk"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 0,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  { "id": "hook", "name": "Hook", "purposeSequence": ["hook"] },
+  { "id": "problem", "name": "Problem", "purposeSequence": ["problem"] },
+  { "id": "demo", "name": "Demo", "purposeSequence": ["demo"] },
+  { "id": "comparison", "name": "Comparison", "purposeSequence": ["comparison"] },
+  { "id": "timeline", "name": "Timeline", "purposeSequence": ["problem", "demo", "result"] },
+  { "id": "workflow", "name": "Workflow", "purposeSequence": ["demo", "demo", "result"] },
+  { "id": "statistics", "name": "Statistics", "purposeSequence": ["proof"] },
+  { "id": "news", "name": "News", "purposeSequence": ["hook", "why", "result"] },
+  { "id": "tutorial", "name": "Tutorial", "purposeSequence": ["hook", "problem", "demo", "result"] },
+  { "id": "top5", "name": "Top 5", "purposeSequence": ["hook", "comparison", "comparison", "comparison", "result"] },
+  { "id": "before-after", "name": "Before / After", "purposeSequence": ["problem", "result"] },
+  { "id": "pricing", "name": "Pricing", "purposeSequence": ["hook", "proof", "comparison"] },
+  { "id": "review", "name": "Review", "purposeSequence": ["hook", "demo", "proof", "result"] },
+  { "id": "explainer", "name": "Explainer", "purposeSequence": ["hook", "problem", "why", "demo", "result"] },
+  { "id": "cta", "name": "CTA", "purposeSequence": ["cta"] }
+]

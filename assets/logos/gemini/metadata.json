@@ -1,0 +1,57 @@
+{
+  "id": "gemini",
+  "name": "Gemini",
+  "category": "logos",
+  "tags": [
+    "ai",
+    "google",
+    "chatbot",
+    "blue"
+  ],
+  "keywords": [
+    "google gemini",
+    "bard"
+  ],
+  "colors": [
+    "#4285F4"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "dark",
+    "light",
+    "sarion",
+    "apple",
+    "cyberpunk"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 10,
+  "quality": "premium",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": false
+    },
+    {
+      "style": "glass",
+      "format": "svg",
+      "file": "glass.svg",
+      "transparent": true
+    },
+    {
+      "style": "dark",
+      "format": "svg",
+      "file": "dark.svg",
+      "transparent": false
+    },
+    {
+      "style": "light",
+      "format": "svg",
+      "file": "light.svg",
+      "transparent": false
+    }
+  ]
+}

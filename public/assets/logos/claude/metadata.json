@@ -1,0 +1,57 @@
+{
+  "id": "claude",
+  "name": "Claude",
+  "category": "logos",
+  "tags": [
+    "ai",
+    "anthropic",
+    "chatbot",
+    "orange"
+  ],
+  "keywords": [
+    "claude ai",
+    "anthropic claude"
+  ],
+  "colors": [
+    "#D97757"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "dark",
+    "light",
+    "sarion",
+    "apple",
+    "cyberpunk"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 10,
+  "quality": "premium",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": false
+    },
+    {
+      "style": "glass",
+      "format": "svg",
+      "file": "glass.svg",
+      "transparent": true
+    },
+    {
+      "style": "dark",
+      "format": "svg",
+      "file": "dark.svg",
+      "transparent": false
+    },
+    {
+      "style": "light",
+      "format": "svg",
+      "file": "light.svg",
+      "transparent": false
+    }
+  ]
+}

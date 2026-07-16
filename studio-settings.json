@@ -1,0 +1,18 @@
+{
+  "defaultThemeId": "sarion",
+  "defaultMotionPackId": "premium-motion",
+  "defaultCaptionStyleId": "sarion",
+  "defaultDirectorModeId": "sarion",
+  "brandPrimaryColor": "#3EA6FF",
+  "brandAccentColor": "#00E5FF",
+  "brandFontHeading": "Poppins",
+  "brandFontBody": "Inter",
+  "outputFolder": "projects/<id>/renders",
+  "copilotModel": "gemini-2.0-flash",
+  "copilotTemperature": 0.6,
+  "copilotMaxTokens": 2048,
+  "copilotStreaming": true,
+  "generationMaxRetries": 3,
+  "generationScoreThreshold": 70,
+  "providerRoutingMode": "balanced"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dollar-bill",
+  "name": "Dollar Bill",
+  "category": "money",
+  "tags": [
+    "money",
+    "cash",
+    "dollar",
+    "$20",
+    "price",
+    "finance"
+  ],
+  "keywords": [
+    "dollar",
+    "bill",
+    "cash",
+    "money flying",
+    "20 dollars"
+  ],
+  "colors": [
+    "#2E7D32"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "sarion"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 5,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": true
+    }
+  ]
+}

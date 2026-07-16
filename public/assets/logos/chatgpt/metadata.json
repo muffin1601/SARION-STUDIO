@@ -1,0 +1,58 @@
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "category": "logos",
+  "tags": [
+    "ai",
+    "openai",
+    "chatbot",
+    "green"
+  ],
+  "keywords": [
+    "chat gpt",
+    "gpt",
+    "openai chat"
+  ],
+  "colors": [
+    "#10A37F"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "dark",
+    "light",
+    "sarion",
+    "apple",
+    "cyberpunk"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 10,
+  "quality": "premium",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": false
+    },
+    {
+      "style": "glass",
+      "format": "svg",
+      "file": "glass.svg",
+      "transparent": true
+    },
+    {
+      "style": "dark",
+      "format": "svg",
+      "file": "dark.svg",
+      "transparent": false
+    },
+    {
+      "style": "light",
+      "format": "svg",
+      "file": "light.svg",
+      "transparent": false
+    }
+  ]
+}

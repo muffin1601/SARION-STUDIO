@@ -1,0 +1,9 @@
+{
+  "apple": { "motionFeel": "minimal", "cameraBias": ["push", "static", "focus"], "intensityCap": "subtle" },
+  "modern-tech": { "motionFeel": "tech", "cameraBias": ["push", "pan", "zoom"], "intensityCap": "standard" },
+  "sarion": { "motionFeel": "tech", "cameraBias": ["push", "zoom", "tracking"], "intensityCap": "standard" },
+  "cyberpunk": { "motionFeel": "glow", "cameraBias": ["shake", "zoom", "orbit"], "intensityCap": "bold" },
+  "minimal": { "motionFeel": "minimal", "cameraBias": ["static", "pan"], "intensityCap": "subtle" },
+  "luxury": { "motionFeel": "slow", "cameraBias": ["orbit", "pull", "focus"], "intensityCap": "subtle" },
+  "default": { "motionFeel": "tech", "cameraBias": ["push", "pan", "zoom"], "intensityCap": "standard" }
+}

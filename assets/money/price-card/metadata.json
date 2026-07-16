@@ -1,0 +1,36 @@
+{
+  "id": "price-card",
+  "name": "Price Card",
+  "category": "money",
+  "tags": [
+    "money",
+    "price",
+    "subscription",
+    "card",
+    "cost"
+  ],
+  "keywords": [
+    "price tag",
+    "subscription cost",
+    "pricing card"
+  ],
+  "colors": [
+    "#111111"
+  ],
+  "themes": [
+    "flat",
+    "glass"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 3,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": true
+    }
+  ]
+}

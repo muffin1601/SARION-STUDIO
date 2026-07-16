@@ -1,0 +1,69 @@
+/**
+ * SARION Studio design tokens — the single source of truth for the redesigned shell
+ * (PrimarySidebar/ContextPanel/CenterPreview/Inspector shell/Onboarding/EmptyState).
+ * Existing Tailwind-based components (Inspector tab bodies, Copilot panel internals,
+ * Timeline internals) are untouched this phase and keep reading tailwind.config.ts's
+ * existing tokens — this file governs only the newly rebuilt shell components.
+ */
+:root {
+  /* ---- Depth scale (replaces the old flat background/surface pair) ---- */
+  --bg-0: #030509; /* app canvas, furthest back */
+  --bg-1: #070a11; /* panel background */
+  --bg-2: #0d1119; /* raised panel / card */
+  --bg-3: #131826; /* hover / active surface */
+  --bg-glass: rgba(13, 17, 25, 0.72);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --text-primary: #f4f6fb;
+  --text-secondary: rgba(244, 246, 251, 0.72);
+  --text-tertiary: rgba(244, 246, 251, 0.46);
+
+  --accent-primary: #3ea6ff;
+  --accent-glow: #00e5ff;
+  --accent-danger: #ff5c7a;
+  --accent-success: #3ce86b;
+  --accent-warning: #f5b942;
+
+  /* ---- Type scale ---- */
+  --font-display: "Poppins", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+
+  /* ---- Spacing scale ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* ---- Radii ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* ---- Elevation ---- */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-3: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --glow-accent: 0 0 32px rgba(62, 166, 255, 0.28);
+
+  /* ---- Motion ---- */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 360ms;
+  --ease-out-premium: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-premium: cubic-bezier(0.65, 0, 0.35, 1);
+}

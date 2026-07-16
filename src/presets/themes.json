@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sarion",
+    "name": "SARION",
+    "colors": {
+      "background": "#050810",
+      "surface": "rgba(255,255,255,0.06)",
+      "primary": "#3EA6FF",
+      "accent": "#00E5FF",
+      "text": "#FFFFFF",
+      "textMuted": "rgba(255,255,255,0.6)"
+    },
+    "fontHeading": "Poppins",
+    "fontBody": "Inter",
+    "cornerRadius": 24,
+    "glass": { "blur": 20, "fillOpacity": 0.06, "borderOpacity": 0.15 },
+    "glow": { "color": "rgba(0,200,255,0.9)", "intensity": 1 },
+    "backgroundStyle": "mesh"
+  },
+  {
+    "id": "modern-tech",
+    "name": "Modern Tech",
+    "colors": {
+      "background": "#0A0F1A",
+      "surface": "rgba(255,255,255,0.05)",
+      "primary": "#4F8CFF",
+      "accent": "#66F0D0",
+      "text": "#FFFFFF",
+      "textMuted": "rgba(255,255,255,0.55)"
+    },
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "cornerRadius": 20,
+    "glass": { "blur": 16, "fillOpacity": 0.05, "borderOpacity": 0.12 },
+    "glow": { "color": "rgba(79,140,255,0.8)", "intensity": 0.8 },
+    "backgroundStyle": "grid"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "colors": {
+      "background": "#000000",
+      "surface": "rgba(255,255,255,0.04)",
+      "primary": "#FFFFFF",
+      "accent": "#0A84FF",
+      "text": "#FFFFFF",
+      "textMuted": "rgba(255,255,255,0.5)"
+    },
+    "fontHeading": "SF Pro",
+    "fontBody": "SF Pro",
+    "cornerRadius": 28,
+    "glass": { "blur": 24, "fillOpacity": 0.04, "borderOpacity": 0.08 },
+    "glow": { "color": "rgba(255,255,255,0.4)", "intensity": 0.5 },
+    "backgroundStyle": "solid"
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk",
+    "colors": {
+      "background": "#08010F",
+      "surface": "rgba(255,0,180,0.06)",
+      "primary": "#FF2FD0",
+      "accent": "#00FFE0",
+      "text": "#FFFFFF",
+      "textMuted": "rgba(255,255,255,0.6)"
+    },
+    "fontHeading": "Poppins",
+    "fontBody": "Inter",
+    "cornerRadius": 12,
+    "glass": { "blur": 14, "fillOpacity": 0.08, "borderOpacity": 0.25 },
+    "glow": { "color": "rgba(255,47,208,0.9)", "intensity": 1.4 },
+    "backgroundStyle": "particles"
+  },
+  {
+    "id": "minimal",
+    "name": "Minimal",
+    "colors": {
+      "background": "#F5F5F7",
+      "surface": "rgba(0,0,0,0.03)",
+      "primary": "#111111",
+      "accent": "#3E6BFF",
+      "text": "#111111",
+      "textMuted": "rgba(0,0,0,0.5)"
+    },
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "cornerRadius": 16,
+    "glass": { "blur": 10, "fillOpacity": 0.03, "borderOpacity": 0.08 },
+    "glow": { "color": "rgba(62,107,255,0.3)", "intensity": 0.3 },
+    "backgroundStyle": "solid"
+  },
+  {
+    "id": "luxury",
+    "name": "Luxury",
+    "colors": {
+      "background": "#0B0906",
+      "surface": "rgba(212,175,55,0.06)",
+      "primary": "#D4AF37",
+      "accent": "#F5E7C1",
+      "text": "#FFFFFF",
+      "textMuted": "rgba(255,255,255,0.55)"
+    },
+    "fontHeading": "Poppins",
+    "fontBody": "Inter",
+    "cornerRadius": 8,
+    "glass": { "blur": 18, "fillOpacity": 0.05, "borderOpacity": 0.2 },
+    "glow": { "color": "rgba(212,175,55,0.8)", "intensity": 1 },
+    "backgroundStyle": "mesh"
+  }
+]

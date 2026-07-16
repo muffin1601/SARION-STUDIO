@@ -1,0 +1,28 @@
+{
+  "id": "dollar",
+  "name": "dollar",
+  "category": "3d",
+  "tags": [
+    "custom",
+    "uploaded",
+    "dollar"
+  ],
+  "keywords": [
+    "dollar"
+  ],
+  "colors": [],
+  "themes": [
+    "custom"
+  ],
+  "author": "User Upload",
+  "license": "user-provided",
+  "priority": 5,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "3d",
+      "format": "png",
+      "file": "3d.png"
+    }
+  ]
+}

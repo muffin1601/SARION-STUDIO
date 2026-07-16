@@ -1,0 +1,16 @@
+.handle {
+  position: relative;
+  flex-shrink: 0;
+  background: var(--border-subtle);
+  transition: background var(--duration-fast) var(--ease-out-premium);
+}
+.handle[data-panel-group-direction="horizontal"] {
+  width: 1px;
+}
+.handle[data-panel-group-direction="vertical"] {
+  height: 1px;
+}
+.handle:hover,
+.handle[data-resize-handle-active] {
+  background: var(--accent-primary);
+}

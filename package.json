@@ -1,0 +1,36 @@
+{
+  "name": "sarion-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SARION Studio core engine — config-driven AI video generation (Phase 1: no UI yet).",
+  "workspaces": ["web"],
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts sarion-ai-comparison out/sarion-ai-comparison.mp4",
+    "build:project": "tsx src/cli/build.ts",
+    "transcribe": "python src/cli/transcribe.py",
+    "assets": "tsx src/cli/assets.ts",
+    "story": "tsx src/cli/story.ts",
+    "build:fromStory": "tsx src/cli/buildFromStory.ts",
+    "direct": "tsx src/cli/direct.ts",
+    "report": "tsx src/cli/report.ts",
+    "roadmap": "tsx src/cli/roadmap.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.190",
+    "@remotion/media-utils": "^4.0.190",
+    "@google/genai": "^2.11.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.190",
+    "typescript": "^5.5.4",
+    "tsx": "^4.19.0",
+    "@types/react": "^18.3.3",
+    "@types/node": "^20.14.0",
+    "vitest": "^2.1.0"
+  }
+}

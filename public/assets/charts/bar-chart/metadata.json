@@ -1,0 +1,35 @@
+{
+  "id": "bar-chart",
+  "name": "Bar Chart",
+  "category": "charts",
+  "tags": [
+    "chart",
+    "comparison",
+    "bars",
+    "data"
+  ],
+  "keywords": [
+    "comparison chart",
+    "bar graph"
+  ],
+  "colors": [
+    "#3EA6FF"
+  ],
+  "themes": [
+    "flat",
+    "glass",
+    "sarion"
+  ],
+  "author": "SARION Studio",
+  "license": "internal",
+  "priority": 0,
+  "quality": "standard",
+  "variants": [
+    {
+      "style": "flat",
+      "format": "svg",
+      "file": "flat.svg",
+      "transparent": true
+    }
+  ]
+}
